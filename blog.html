@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Satoshi's House & Co</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="img/icono blog.jpg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<style>
+    a, h2, h5, h6{
+         font-family: 'Permanent Marker', cursive;
+    }
+</style>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+         <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="text-danger me-2" viewBox="0 0 24 24">
+    <path d="M21.7 3.3a1 1 0 0 0-1.4 0L12.6 11H4a1 1 0 0 0-1 1v1a9 9 0 0 0 6 8.48V22h6v-.52A9 9 0 0 0 21 13v-1a1 1 0 0 0-.29-.71l-.5-.5 1.49-6.09a1 1 0 0 0 0-1.4zM15.4 11l3.8-3.8-.9 3.8h-2.9zM5.07 13h13.86A7.01 7.01 0 0 1 12 19a7.01 7.01 0 0 1-6.93-6z"/>
+        </svg>Satoshi's House & Co
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fa-solid fa-house me-1"></i>Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html"><i class="fa-solid fa-torii-gate me-1"></i>Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link d-flex align-items-center text-nowrap" href="tienda.html">
+                      <i class="bi bi-bag-fill me-1"></i>Tienda
+                      </a>
+                   </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-semibold" href="contactos.html"><i class="fa-brands fa-whatsapp me-1"></i>Contactos</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link d-flex align-items-center text-nowrap" href="blog.html">
+                      <i class="bi bi-journal-text me-1"></i>Blog
+                       </a>
+                    </li>
+                   <li class="nav-item">
+                      <a class="nav-link d-flex align-items-center text-nowrap" href="noticias.html">
+                      <i class="bi bi-megaphone-fill me-1"></i>Noticias
+                       </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+ 
+  <main class="py-5 flex-grow-1">
+    <div class="container">
+      
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-uppercase">Nuestro Blog Ramen</h2>
+        <p class="text-muted">Artículos, guías de preparación y secretos de la cultura japonesa.</p>
+      </div>
+
+      <div class="row g-4">
+       
+        <div class="col-lg-8">
+          <h5 class="fw-bold mb-3">Últimas Entradas</h5>
+
+       
+          <div class="card mb-4 shadow-sm border-0">
+            <div class="row g-0 align-items-center">
+              <div class="col-md-5">
+                <img src="img/preparación.jpg" class="img-fluid rounded-start w-100" alt="Cocción lenta de caldo Tonkotsu" style="height: 220px; object-fit: cover;">
+              </div>
+              <div class="col-md-7">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">El Secreto de un Caldo Tonkotsu de 12 Horas</h5>
+                  <p class="card-text text-muted small">
+                    Descubre cómo lograr esa textura cremosa y profunda sin aditivos artificiales, cuidando la temperatura y los tiempos de cocción.
+                  </p>
+                  <p class="card-text text-muted small">
+                    <i class="bi bi-calendar3 me-1"></i> Publicado el 26 de Octubre, 2026
+                  </p>
+                  <a href="#" class="btn btn-primary btn-sm">Leer Artículo Completo</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card -->
+          <div class="card mb-4 shadow-sm border-0">
+            <div class="row g-0 align-items-center">
+              <div class="col-md-5">
+                <img src="img/imagen two.jpg" class="img-fluid rounded-start w-100" alt="Tipos de Tare: Shoyu, Miso y Shio" style="height: 220px; object-fit: cover;">
+              </div>
+              <div class="col-md-7">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Shoyu, Miso o Shio: ¿Cuál Elegir?</h5>
+                  <p class="card-text text-muted small">
+                    Aprende a diferenciar cada base aromática (tare) y descubre qué combinación va mejor con tus toppings favoritos.
+                  </p>
+                  <p class="card-text text-muted small">
+                    <i class="bi bi-calendar3 me-1"></i> Publicado el 13 de Noviembre, 2026
+                  </p>
+                  <a href="#" class="btn btn-outline-primary btn-sm">Leer Artículo Completo</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+        <aside class="col-lg-4">
+          <!-- Card con mis temas -->
+          <div class="card shadow-sm border-0 mb-4">
+            <div class="card-body">
+              <h6 class="card-title fw-bold mb-3">Temas Frecuentes</h6>
+              <div class="d-grid gap-2">
+                <a href="#" class="btn btn-outline-secondary btn-sm text-start">
+                  <i class="bi bi-cup-hot me-2"></i>Caldos Artesanales (14 artículos)
+                </a>
+                <a href="#" class="btn btn-outline-secondary btn-sm text-start">
+                  <i class="bi bi-geo-alt me-2"></i>Tradición Japonesa (8 artículos)
+                </a>
+                <a href="#" class="btn btn-outline-secondary btn-sm text-start">
+                  <i class="bi bi-egg-fried me-2"></i>Toppings y Fideos en Casa (21 artículos)
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card mas -->
+          <div class="card shadow-sm border-0">
+            <div class="card-body">
+              <h6 class="card-title fw-bold mb-2">
+                <i class="bi bi-people-fill text-primary me-2"></i>Sobre Nuestra Pasión
+              </h6>
+              <p class="card-text text-muted small mb-0">
+                Somos un equipo de cocineros y amantes de la gastronomía japonesa dedicados a compartir la técnica detrás del auténtico ramen artesanal en cada bowl.
+              </p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-4">
+    <div class="container">
+      <small>Satoshi's House & Co — Pasión por el auténtico ramen.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Satoshi's House & Co</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="img/icono nosotros.jpg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+    <style>
+        body {
+            font-family: 'Lora', serif;
+            color: #222222;
+            line-height: 1.65;
+        }
+        h1, h2, h3, h4, a, .navbar-brand {
+            font-family: 'Permanent Marker', cursive;
+            letter-spacing: 0.04em;
+        }
+        .historia-img {
+            height: 230px;
+            object-fit: cover;
+        }
+        .equipo-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+        }
+    </style>
+       </head>
+    <body class="bg-light d-flex flex-column min-vh-100"
+      data-bs-spy="scroll"
+      data-bs-target="#spyNosotros"
+      data-bs-root-margin="0px 0px -40%"
+      data-bs-smooth-scroll="true"
+      tabindex="0">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="text-danger me-2" viewBox="0 0 24 24">
+                    <path d="M21.7 3.3a1 1 0 0 0-1.4 0L12.6 11H4a1 1 0 0 0-1 1v1a9 9 0 0 0 6 8.48V22h6v-.52A9 9 0 0 0 21 13v-1a1 1 0 0 0-.29-.71l-.5-.5 1.49-6.09a1 1 0 0 0 0-1.4zM15.4 11l3.8-3.8-.9 3.8h-2.9zM5.07 13h13.86A7.01 7.01 0 0 1 12 19a7.01 7.01 0 0 1-6.93-6z"/>
+                </svg>
+                Satoshi's House Co
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fa-solid fa-house me-1"></i>Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-semibold" href="nosotros.html"><i class="fa-solid fa-torii-gate me-1"></i>Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center text-nowrap" href="tienda.html">
+                            <i class="bi bi-bag-fill me-1"></i>Tienda
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Especialidades
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.html#favoritos">Tonkotsu Clásico de la Casa</a></li>
+                            <li><a class="dropdown-item" href="index.html#favoritos">Shoyu Ahumado Satoshi</a></li>
+                            <li><a class="dropdown-item" href="index.html#favoritos">Miso Picante del Monte</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html"><i class="fa-brands fa-whatsapp me-1"></i>Contactos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center text-nowrap" href="blog.html">
+                            <i class="bi bi-journal-text me-1"></i>Blog
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center text-nowrap" href="noticias.html">
+                            <i class="bi bi-megaphone-fill me-1"></i>Noticias
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-5 flex-grow-1">
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <h2 class="text-uppercase mb-2">Sobre Nosotros</h2>
+                <nav id="spyNosotros" class="nav nav-pills justify-content-center gap-2 mb-4">
+                    <a class="nav-link" href="#historia">Historia</a>
+                    <a class="nav-link" href="#pilares">Pilares</a>
+                    <a class="nav-link" href="#equipo">Equipo</a>
+                </nav>
+                <p class="text-muted">Rescatamos las recetas auténticas de Tokio con ingredientes frescos y caldos cocinados a fuego lento.</p>
+            </div>
+
+            <div class="card border-0 shadow-sm p-4 mb-5">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-5">
+                        <img src="img/preparación.jpg" class="img-fluid rounded historia-img w-100" alt="Nuestra Historia Satoshi's House &amp; Co">
+                    </div>
+                    <div class="col-md-7">
+                        <h4 class="mb-3" id="historia">Nuestra Historia</h4>
+                        <p class="text-muted small mb-2">
+                            Nacimos con el propósito de compartir la riqueza gastronómica de la cultura oriental a través de tazones llenos de sabor, textura y equilibrio, elaborando fideos artesanales y caldos concentrados cada día.
+                        </p>
+                        <p class="text-muted small fst-italic mb-3">
+                            "Un buen ramen no solo reconforta el paladar, también reúne a las personas alrededor de la barra."
+                        </p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="contactos.html" class="btn btn-primary btn-sm px-3">
+                                <i class="bi bi-geo-alt-fill me-1"></i> Visítanos
+                            </a>
+                            <button type="button"
+                                    class="btn btn-outline-dark btn-sm px-3"
+                                    data-bs-toggle="popover"
+                                    data-bs-trigger="focus"
+                                    data-bs-title="Nuestra cocina"
+                                    data-bs-content="Caldos cocidos a fuego lento y fideos artesanales preparados cada día para mantener su textura.">
+                                <i class="bi bi-cup-hot me-1"></i> Dato de cocina
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mb-4">
+                <h3 class="text-uppercase" id="pilares">Nuestros Pilares</h3>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm p-4 text-center h-100">
+                        <div class="mb-2">
+                            <i class="bi bi-check-circle-fill text-success fs-3"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Calidad Constante</h5>
+                        <p class="text-muted small mb-0">
+                            Cocción lenta de hasta 12 horas en nuestros caldos y selección diaria de insumos frescos.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm p-4 text-center h-100">
+                        <div class="mb-2">
+                            <i class="bi bi-people-fill text-primary fs-3"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Tradición Artesanal</h5>
+                        <p class="text-muted small mb-0">
+                            Respetamos las técnicas clásicas japonesas desde el amasado de fideos hasta el tare de cada plato.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm p-4 text-center h-100">
+                        <div class="mb-2">
+                            <i class="bi bi-heart-fill text-danger fs-3"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Atención Cercana</h5>
+                        <p class="text-muted small mb-0">
+                            Un ambiente cálido inspirado en las calles nocturnas de Japón para disfrutar y compartir.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mb-4">
+                <h3 class="text-uppercase" id="equipo">Nuestro Equipo</h3>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm p-4 text-center h-100">
+                        <img src="img/imagen two.jpg" class="rounded-circle mx-auto mb-3 equipo-img border border-2 border-light shadow-sm" alt="Kenji Satoshi">
+                        <h5 class="fw-bold mb-1">Kenji Satoshi</h5>
+                        <p class="text-muted small mb-0">Maestro ramenero y creador de caldos de la casa</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm p-4 text-center h-100">
+                        <img src="img/imagen three.webp" class="rounded-circle mx-auto mb-3 equipo-img border border-2 border-light shadow-sm" alt="Aiko Tanaka">
+                        <h5 class="fw-bold mb-1">Aiko Tanaka</h5>
+                        <p class="text-muted small mb-0">Especialista en fideos artesanales y tare japonés</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-3 mt-auto">
+        <div class="container text-center">
+            <small class="text-light">Satoshi's & House Co — Pasión por el buen ramen.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]');
+        [...popoverTriggerList].map(el => new bootstrap.Popover(el));
+    </script>
+</body>
+</html>

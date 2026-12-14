@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - Satoshi's House & Co</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="img/icono tienda.jpg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <style>
+        h2, h3, h6, a{
+             font-family: 'Permanent Marker', cursive;
+        }
+    </style>
+      <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="text-danger me-2" viewBox="0 0 24 24">
+    <path d="M21.7 3.3a1 1 0 0 0-1.4 0L12.6 11H4a1 1 0 0 0-1 1v1a9 9 0 0 0 6 8.48V22h6v-.52A9 9 0 0 0 21 13v-1a1 1 0 0 0-.29-.71l-.5-.5 1.49-6.09a1 1 0 0 0 0-1.4zM15.4 11l3.8-3.8-.9 3.8h-2.9zM5.07 13h13.86A7.01 7.01 0 0 1 12 19a7.01 7.01 0 0 1-6.93-6z"/>
+        </svg>Satoshi's House & Co
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+           
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 align-items-lg-center">
+    <li class="nav-item">
+        <a class="nav-link active fw-semibold d-flex align-items-center text-nowrap" href="index.html">
+            <i class="fa-solid fa-house me-1"></i>Inicio
+        </a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link d-flex align-items-center text-nowrap" href="nosotros.html">
+            <i class="fa-solid fa-torii-gate me-1"></i>Nosotros
+        </a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link d-flex align-items-center text-nowrap" href="tienda.html">
+        <i class="bi bi-bag-fill me-1"></i>Tienda
+        </a>
+    </li>
+    <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle d-flex align-items-center text-nowrap" href="#" role="button" data-bs-toggle="dropdown">
+            Especialidades
+        </a>
+        <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Tonkotsu Clásico de la Casa</a></li>
+            <li><a class="dropdown-item" href="#">Shoyu Ahumado Satoshi</a></li>
+            <li><a class="dropdown-item" href="#">Miso Picante del Monte</a></li>
+        </ul>
+      </li>
+        <li class="nav-item">
+           <a class="nav-link d-flex align-items-center text-nowrap" href="contactos.html">
+        <i class="fa-brands fa-whatsapp me-1"></i>Contactos
+          </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link d-flex align-items-center text-nowrap" href="blog.html">
+            <i class="bi bi-journal-text me-1"></i>Blog
+           </a>
+        </li>
+        <li class="nav-item">
+               <a class="nav-link d-flex align-items-center text-nowrap" href="noticias.html">
+               <i class="bi bi-megaphone-fill me-1"></i>Noticias
+              </a>
+        </li>
+        </ul>
+               <form class="d-flex" role="search">
+               <input class="form-control form-control-sm me-2" type="search" placeholder="Buscar Ramen..." aria-label="Buscar">
+               <button class="btn btn-outline-success btn-sm" type="submit">Buscar</button>
+               </form>
+            </div>
+        </div>
+    </nav>
+
+<!-- Mis tarjetas -->
+    <section class="py-5 bg-white">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold text-uppercase">Nuestros Productos</h2>
+          <p class="text-muted mb-3">Explora nuestra selección de ramen artesanal y combos de la casa.</p>
+
+          <!-- Componente: Collapse Independiente -->
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="collapse" data-bs-target="#infoEnvio" aria-expanded="false" aria-controls="infoEnvio">
+            <i class="fa-solid fa-truck me-1"></i> Información de Envío
+          </button>
+          <div class="collapse mt-3" id="infoEnvio">
+            <div class="card card-body bg-light border mx-auto text-start small" style="max-width: 600px;">
+              <strong>Envíos y Empaque Térmico:</strong> Entregamos en Lima Metropolitana en 35–45 min. Todos los bowls viajan con el caldo y los fideos separados en envases térmicos para mantener la textura ideal.
+            </div>
+          </div>
+        </div>
+
+        <h3 class="text-center fw-bold text-uppercase mb-4">Carta de Ramen — Satoshi's House & Co</h3>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <!-- Producto 1 -->
+          <div class="col">
+            <div class="border rounded p-3 h-100 d-flex flex-column text-center bg-light">
+              <img src="img/catalogo1.jpg" class="img-fluid rounded mb-3" alt="Tonkotsu Clásico de la Casa" style="height: 190px; width: 100%; object-fit: cover;">
+              <h6 class="fw-bold">Tonkotsu Clásico de la Casa</h6>
+              <p class="text-muted small">Caldo cremoso de cocción lenta, chashu y huevo marinado.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="fw-bold text-success fs-5">S/ 28.00</span>
+                <div class="d-flex gap-1">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Cocción lenta 12h. Chashu y huevo ajitama.">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto1">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Producto 2 -->
+          <div class="col">
+            <div class="border rounded p-3 h-100 d-flex flex-column text-center bg-light">
+              <img src="img/catalogo2.webp" class="img-fluid rounded mb-3" alt="Shoyu Ahumado Satoshi" style="height: 190px; width: 100%; object-fit: cover;">
+              <h6 class="fw-bold">Shoyu Ahumado Satoshi</h6>
+              <p class="text-muted small">Base de soya fermentada con toque ahumado y fideos artesanales.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="fw-bold text-success fs-5">S/ 27.00</span>
+                <div class="d-flex gap-1">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Soya ahumada artesanal, naruto y fideos medios.">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto2">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Producto 3 -->
+          <div class="col">
+            <div class="border rounded p-3 h-100 d-flex flex-column text-center bg-light">
+              <img src="img/catalogo3.jpg" class="img-fluid rounded mb-3" alt="Miso Picante del Monte" style="height: 190px; width: 100%; object-fit: cover;">
+              <h6 class="fw-bold">Miso Picante del Monte</h6>
+              <p class="text-muted small">Pasta de miso con aceite picante de la casa y brotes.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="fw-bold text-success fs-5">S/ 29.00</span>
+                <div class="d-flex gap-1">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Picante medio-alto con ajo negro y brotes.">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto3">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Producto 4 -->
+          <div class="col">
+            <div class="border rounded p-3 h-100 d-flex flex-column text-center bg-light">
+              <img src="img/catalogo4.avif" class="img-fluid rounded mb-3" alt="Ramen Especial de Temporada" style="height: 190px; width: 100%; object-fit: cover;">
+              <h6 class="fw-bold">Ramen Especial de Temporada</h6>
+              <p class="text-muted small">Edición de temporada con caldo profundo y acompañamientos.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="fw-bold text-success fs-5">S/ 32.00</span>
+                <div class="d-flex gap-1">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Edición limitada con vegetales salteados.">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto4">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Producto 5 -->
+          <div class="col">
+            <div class="border rounded p-3 h-100 d-flex flex-column text-center bg-light">
+              <img src="img/catalogo5.avif" class="img-fluid rounded mb-3" alt="Combo Satoshi Dúo" style="height: 190px; width: 100%; object-fit: cover;">
+              <h6 class="fw-bold">Combo Satoshi Dúo</h6>
+              <p class="text-muted small">Dos bowls de ramen a elección más entradas para compartir.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="fw-bold text-success fs-5">S/ 54.00</span>
+                <div class="d-flex gap-1">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="2 bowls a elección + 6 gyozas a la plancha.">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto5">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Producto 6 -->
+          <div class="col">
+            <div class="border rounded p-3 h-100 d-flex flex-column text-center bg-light">
+              <img src="img/catalogo6.jpg" class="img-fluid rounded mb-3" alt="Combo Satoshi Familiar" style="height: 190px; width: 100%; object-fit: cover;">
+              <h6 class="fw-bold">Combo Satoshi Familiar</h6>
+              <p class="text-muted small">Cuatro bowls de ramen y extras para toda la mesa.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-2 border-top">
+                <span class="fw-bold text-success fs-5">S/ 98.00</span>
+                <div class="d-flex gap-1">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="4 bowls + 12 gyozas + 4 bebidas.">
+                    <i class="bi bi-info-circle"></i>
+                  </button>
+                  <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto6">
+                    Ficha
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-white py-3 mt-auto">
+      <div class="container text-center">
+        <small class="text-light">Satoshi's House & Co — Pasión por el buen ramen.</small>
+      </div>
+    </footer>
+
+    <!-- Modales de Ficha Técnica -->
+    <div class="modal fade" id="modalProducto1" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title fw-bold">Ficha — Tonkotsu Clásico de la Casa</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p><strong>Base:</strong> Caldo de hueso de cerdo cocido 12 horas a fuego lento.</p>
+            <p><strong>Toppings:</strong> Chashu braseado, huevo marinado (ajitama), alga nori, cebollín y aceite aromático.</p>
+            <p class="mb-0 text-success fw-bold">Precio: S/ 28.00 (650 ml)</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+            <a href="contactos.html" class="btn btn-success btn-sm">Pedir ahora</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalProducto2" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title fw-bold">Ficha — Shoyu Ahumado Satoshi</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p><strong>Base:</strong> Caldo claro de ave y dashi con salsa de soya fermentada ahumada.</p>
+            <p><strong>Toppings:</strong> Pechuga tierna, huevo marinado, narutomaki, brotes y sésamo.</p>
+            <p class="mb-0 text-success fw-bold">Precio: S/ 27.00 (650 ml)</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+            <a href="contactos.html" class="btn btn-success btn-sm">Pedir ahora</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalProducto3" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title fw-bold">Ficha — Miso Picante del Monte</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p><strong>Base:</strong> Mezcla de miso rojo y blanco con aceite picante artesanal.</p>
+            <p><strong>Toppings:</strong> Cerdo sazonado, huevo marinado, brotes de soya, negi y nori.</p>
+            <p class="mb-0 text-success fw-bold">Precio: S/ 29.00 (650 ml)</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+            <a href="contactos.html" class="btn btn-success btn-sm">Pedir ahora</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalProducto4" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title fw-bold">Ficha — Ramen Especial de Temporada</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p><strong>Base:</strong> Caldo profundo de receta estacional con tare especial del chef.</p>
+            <p><strong>Toppings:</strong> Corte especial de la semana, huevo marinado, vegetales frescos y aceite de sésamo.</p>
+            <p class="mb-0 text-success fw-bold">Precio: S/ 32.00 (680 ml)</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+            <a href="contactos.html" class="btn btn-success btn-sm">Pedir ahora</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalProducto5" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title fw-bold">Ficha — Combo Satoshi Dúo</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p><strong>Incluye:</strong> 2 bowls de ramen a elección (Tonkotsu, Shoyu o Miso).</p>
+            <p><strong>Entradas:</strong> 6 gyozas de cerdo y verduras selladas a la plancha con salsa ponzu.</p>
+            <p class="mb-0 text-success fw-bold">Precio: S/ 54.00</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+            <a href="contactos.html" class="btn btn-success btn-sm">Pedir ahora</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalProducto6" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title fw-bold">Ficha — Combo Satoshi Familiar</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p><strong>Incluye:</strong> 4 bowls de ramen a elección + porción extra de huevo marinado y chashu.</p>
+            <p><strong>Entradas y bebidas:</strong> 12 gyozas a la plancha + 4 bebidas de la casa.</p>
+            <p class="mb-0 text-success fw-bold">Precio: S/ 98.00</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+            <a href="contactos.html" class="btn btn-success btn-sm">Pedir ahora</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+      [...tooltipTriggerList].map(el => new bootstrap.Tooltip(el));
+    </script>
+</body>
+</html>

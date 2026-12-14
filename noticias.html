@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noticias — Satoshi's House & Co</title>
+  <link rel="icon" href="img/icono noticias.jpg" type="image/jpg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    body {
+      font-family: 'Lora', serif;
+    }
+    .navbar-brand, .nav-link {
+      font-family: 'Permanent Marker', cursive;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .navbar-brand {
+      font-size: 1.35rem;
+    }
+    h2{
+         font-family: 'Permanent Marker', cursive;
+    }
+  </style>
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+
+  <nav class="navbar navbar-expand-xl navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center text-nowrap" href="index.html">
+        <i class="fa-solid fa-bowl-rice text-danger me-2"></i>Satoshi's House Co
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 align-items-xl-center gap-xl-2">
+          <li class="nav-item">
+            <a class="nav-link d-flex align-items-center text-nowrap" href="index.html">
+              <i class="fa-solid fa-house me-1"></i>Inicio
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link d-flex align-items-center text-nowrap" href="nosotros.html">
+              <i class="fa-solid fa-torii-gate me-1"></i>Nosotros
+            </a>
+          </li> 
+         <li class="nav-item">
+             <a class="nav-link d-flex align-items-center text-nowrap" href="tienda.html">
+             <i class="bi bi-bag-fill me-1"></i>Tienda
+             </a>
+         </li>
+          <li class="nav-item">
+            <a class="nav-link d-flex align-items-center text-nowrap" href="contactos.html">
+              <i class="fa-brands fa-whatsapp me-1"></i>Contactos
+            </a>
+          </li>
+          <li class="nav-item">
+              <a class="nav-link d-flex align-items-center text-nowrap" href="blog.html">
+               <i class="bi bi-journal-text me-1"></i>Blog
+              </a>
+           </li>
+          <li class="nav-item">
+             <a class="nav-link d-flex align-items-center text-nowrap" href="noticias.html">
+              <i class="bi bi-megaphone-fill me-1"></i>Noticias
+             </a>
+           </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <main class="py-5 flex-grow-1">
+    <div class="container">
+     
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-uppercase">Novedades y Anuncios del Sistema</h2>
+        <p class="text-muted">Mantente informado sobre talleres, estado de envíos y comunicados del local.</p>
+      </div>
+
+      <div class="row g-4">
+    
+        <div class="col-lg-7">
+          <h5 class="fw-bold mb-3">Alertas Categorizadas (Tabs)</h5>
+
+          <ul class="nav nav-tabs mb-3" id="alertasTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="todas-tab" data-bs-toggle="tab" data-bs-target="#tab-todas" type="button" role="tab">
+                <i class="bi bi-list-ul me-1"></i>Todas (3)
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-success" id="exito-tab" data-bs-toggle="tab" data-bs-target="#tab-exito" type="button" role="tab">
+                <i class="bi bi-check-circle-fill me-1"></i>Éxito (4)
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-danger" id="critico-tab" data-bs-toggle="tab" data-bs-target="#tab-critico" type="button" role="tab">
+                <i class="bi bi-exclamation-triangle-fill me-1"></i>Crítico (1)
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-warning" id="aviso-tab" data-bs-toggle="tab" data-bs-target="#tab-aviso" type="button" role="tab">
+                <i class="bi bi-gear-fill me-1"></i>Aviso (2)
+              </button>
+            </li>
+          </ul>
+
+          <div class="tab-content bg-white border rounded p-4 shadow-sm" id="alertasTabsContent">
+            <!-- Tab Todas -->
+            <div class="tab-pane fade show active" id="tab-todas" role="tabpanel">
+              <h6 class="fw-bold mb-3">Registro Completo de Avisos</h6>
+              <div class="alert alert-success" role="alert">
+                <strong>[Éxito]</strong> Nueva tanda de caldo Tonkotsu de 12 horas y fideos artesanales lista en local y pedidos.
+              </div>
+              <div class="alert alert-danger" role="alert">
+                <strong>[Crítico]</strong> Demora temporal en rutas de reparto por tráfico intenso. Estamos coordinando entregas.
+              </div>
+              <div class="alert alert-warning mb-0" role="alert">
+                <strong>[Aviso]</strong> El sistema de reservas y pedidos en línea tendrá mantenimiento este fin de semana.
+              </div>
+            </div>
+
+            <!-- Tab Éxito -->
+            <div class="tab-pane fade" id="tab-exito" role="tabpanel">
+              <div class="alert alert-success mb-0" role="alert">
+                <strong>[Éxito]</strong> Nueva tanda de caldo Tonkotsu de 12 horas y fideos artesanales lista en local y pedidos.
+              </div>
+              <div class="alert alert-success" role="alert">
+                <strong>[Éxito]</strong> Stock completo de huevo marinado (ajitama) y chashu braseado disponible hoy.
+              </div>
+              <div class="alert alert-success" role="alert">
+                <strong>[Éxito]</strong> Habilitamos nuevas cajas térmicas para mantener el ramen caliente en entregas a domicilio.
+              </div>
+              <div class="alert alert-success" role="alert">
+                <strong>[Éxito]</strong> Se agotaron los cupos del taller de esta semana y ya abrimos nuevas fechas para diciembre.
+              </div>
+            </div>
+
+            <!-- Tab Crítico -->
+            <div class="tab-pane fade" id="tab-critico" role="tabpanel">
+              <div class="alert alert-danger mb-0" role="alert">
+                <strong>[Crítico]</strong> Demora temporal en rutas de reparto por tráfico intenso. Estamos coordinando entregas.
+              </div>
+            </div>
+
+            <!-- Tab Aviso -->
+            <div class="tab-pane fade" id="tab-aviso" role="tabpanel">
+              <div class="alert alert-warning mb-0" role="alert">
+                <strong>[Aviso]</strong> El sistema de reservas y pedidos en línea tendrá mantenimiento este fin de semana.
+              </div>
+              <div class="alert alert-warning mb-0" role="alert">
+                <strong>[Aviso]</strong> Actualizaremos la carta de temporada y los precios de combos este lunes.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <h5 class="fw-bold mb-3">Novedades Frecuentes (Acordeón)</h5>
+
+          <div class="accordion shadow-sm" id="acordeonNovedades">
+            <!-- Ítem 1 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingUno">
+                <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseUno" aria-expanded="true" aria-controls="collapseUno">
+                  ¿Cuándo es el próximo taller de Ramen?
+                </button>
+              </h2>
+              <div id="collapseUno" class="accordion-collapse collapse show" aria-labelledby="headingUno" data-bs-parent="#acordeonNovedades">
+                <div class="accordion-body small text-muted">
+                  El próximo taller práctico se realizará el <strong>18 de Diciembre</strong> en nuestro local principal. Revisa nuestro blog para ver los detalles e inscripción.
+                </div>
+              </div>
+            </div>
+
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingDos">
+                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDos" aria-expanded="false" aria-controls="collapseDos">
+                  ¿Cómo reporto un problema con mi pedido?
+                </button>
+              </h2>
+              <div id="collapseDos" class="accordion-collapse collapse" aria-labelledby="headingDos" data-bs-parent="#acordeonNovedades">
+                <div class="accordion-body small text-muted">
+                  Escríbenos desde la sección de <strong>Contactos</strong> indicando tu número de orden para resolverlo de inmediato.
+                </div>
+              </div>
+            </div>
+      
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingTres">
+                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTres" aria-expanded="false" aria-controls="collapseTres">
+                  ¿Hay nuevas promociones de fin de año?
+                </button>
+              </h2>
+              <div id="collapseTres" class="accordion-collapse collapse" aria-labelledby="headingTres" data-bs-parent="#acordeonNovedades">
+                <div class="accordion-body small text-muted">
+                  Sí, lanzaremos combos especiales de temporada (*Dúo* y *Familiar*) disponibles en la sección <strong>Tienda</strong>.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+  <footer class="bg-dark text-white text-center py-3 mt-4">
+    <div class="container">
+      <small>Satoshi's & House Co — Pasión por el auténtico ramen.</small>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
